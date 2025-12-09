@@ -179,27 +179,27 @@ In Home view, all the views button will be available. User will land on specific
 
 ## Info Page
 
-https://github.com/ankitlimani/Business_Insights_360/blob/main/Resources/Homepage.png
+<img src="https://github.com/ankitlimani/Business_Insights_360/blob/main/Resources/Homepage.png" class="center">
 
 ## Finance View
 
-https://github.com/ankitlimani/Business_Insights_360/blob/main/Resources/Finance%20View.png
+<img src="https://github.com/ankitlimani/Business_Insights_360/blob/main/Resources/Finance%20View.png" class="center">
 
 ## Sales View
 
-https://github.com/ankitlimani/Business_Insights_360/blob/main/Resources/Sales%20View.png
+<img src="https://github.com/ankitlimani/Business_Insights_360/blob/main/Resources/Sales%20View.png" class="center">
 
 ## Marketing View
 
-https://github.com/ankitlimani/Business_Insights_360/blob/main/Resources/Marketing%20View.png
+<img src="https://github.com/ankitlimani/Business_Insights_360/blob/main/Resources/Marketing%20View.png" class="center">
 
 ## Supply chain View
 
-https://github.com/ankitlimani/Business_Insights_360/blob/main/Resources/Supply%20Chain%20View.png
+<img src="https://github.com/ankitlimani/Business_Insights_360/blob/main/Resources/Supply%20Chain%20View.png" class="center">
 
 ## Executive View
 
-https://github.com/ankitlimani/Business_Insights_360/blob/main/Resources/Executive%20View.png
+<img src="https://github.com/ankitlimani/Business_Insights_360/blob/main/Resources/Executive%20View.png" class="center">
 
 
 you can find the full report file here : [Report](https://github.com/ankitlimani/Business_Insights_360/blob/main/Report/business_insights_360.pbix)
